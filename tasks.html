@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="FocusMate helps students organize schoolwork, manage study time, and build healthy study habits." name="description"/>
+  <title>
+   My Tasks | FocusMate
+  </title>
+  <link href="focusmate-logo.png" rel="icon" type="image/png"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <a aria-label="FocusMate home" class="brand" href="index.html">
+    <img alt="FocusMate logo: an open book and focus target" src="focusmate-logo.png"/>
+   </a>
+   <nav aria-label="Main navigation" class="navigation">
+    <a class="nav-link" href="index.html">
+     Home
+    </a>
+    <a class="nav-link" href="about.html">
+     About
+    </a>
+    <a class="nav-link" href="timer.html">
+     Focus Timer
+    </a>
+    <a aria-current="page" class="nav-link current" href="tasks.html">
+     My Tasks
+    </a>
+    <a class="nav-link" href="planner.html">
+     Study Planner
+    </a>
+    <a class="nav-link" href="tips.html">
+     Study Tips
+    </a>
+    <a class="nav-link" href="resources.html">
+     Resources
+    </a>
+    <a class="nav-link" href="wellness.html">
+     Wellness
+    </a>
+   </nav>
+  </header>
+  <main class="page" id="main">
+   <section class="page-heading">
+    <p class="eyebrow">
+     YOUR MINI PLAN
+    </p>
+    <h1>
+     Today's priorities
+    </h1>
+    <p class="lead">
+     Write down your tasks and check them off as you finish. Your list is saved in this browser.
+    </p>
+   </section>
+   <div class="two-column">
+    <section class="content-card">
+     <h2>
+      Task list
+     </h2>
+     <form id="task-form">
+      <label class="sr-only" for="task-input">
+       New task
+      </label>
+      <input id="task-input" placeholder="e.g. Review biology notes" required="" type="text"/>
+      <button class="button primary" type="submit">
+       Add task
+      </button>
+     </form>
+     <ul aria-label="Your tasks" class="task-list" id="task-list">
+     </ul>
+     <div class="progress-area">
+      <div aria-label="Tasks completed" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="progress-track" id="progress-bar" role="progressbar">
+       <span id="progress-fill">
+       </span>
+      </div>
+      <p id="progress-text" role="status">
+       0 of 0 tasks complete
+      </p>
+     </div>
+    </section>
+    <aside class="side-card">
+     <div aria-hidden="true" class="round-illustration">
+      ☑
+     </div>
+     <h2>
+      One thing at a time.
+     </h2>
+     <p>
+      You don't have to finish everything at once. Start with what matters most.
+     </p>
+     <a class="button secondary" href="planner.html">
+      Open my planner
+     </a>
+    </aside>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <span>
+    FocusMate &middot; Focus better. Feel lighter. Achieve more.
+   </span>
+  </footer>
+ </body>
+</html>

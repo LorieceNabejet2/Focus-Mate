@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="FocusMate helps students organize schoolwork, manage study time, and build healthy study habits." name="description"/>
+  <title>
+   Study Planner | FocusMate
+  </title>
+  <link href="focusmate-logo.png" rel="icon" type="image/png"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <a aria-label="FocusMate home" class="brand" href="index.html">
+    <img alt="FocusMate logo: an open book and focus target" src="focusmate-logo.png"/>
+   </a>
+   <nav aria-label="Main navigation" class="navigation">
+    <a class="nav-link" href="index.html">
+     Home
+    </a>
+    <a class="nav-link" href="about.html">
+     About
+    </a>
+    <a class="nav-link" href="timer.html">
+     Focus Timer
+    </a>
+    <a class="nav-link" href="tasks.html">
+     My Tasks
+    </a>
+    <a aria-current="page" class="nav-link current" href="planner.html">
+     Study Planner
+    </a>
+    <a class="nav-link" href="tips.html">
+     Study Tips
+    </a>
+    <a class="nav-link" href="resources.html">
+     Resources
+    </a>
+    <a class="nav-link" href="wellness.html">
+     Wellness
+    </a>
+   </nav>
+  </header>
+  <main class="page" id="main">
+   <section class="page-heading">
+    <p class="eyebrow">
+     PLAN WITH INTENTION
+    </p>
+    <h1>
+     Your study planner
+    </h1>
+    <p class="lead">
+     Set one goal and choose study times that fit your day. Your entries are saved in this browser.
+    </p>
+   </section>
+   <div class="card-grid planner-grid">
+    <section class="content-card">
+     <h2>
+      Today's goal
+     </h2>
+     <label for="study-goal">
+      What do you want to accomplish?
+     </label>
+     <textarea id="study-goal" placeholder="Example: Finish my science notes and review key terms."></textarea>
+     <button class="button primary" id="save-goal" type="button">
+      Save goal
+     </button>
+     <p class="status-message" id="goal-status" role="status">
+     </p>
+    </section>
+    <section class="content-card lavender">
+     <h2>
+      Study sessions
+     </h2>
+     <div class="session-label">
+      <label for="session-time-1">
+       Session 1
+      </label>
+      <div class="session-fields">
+       <input class="session-time" id="session-time-1" type="time" value="09:00"/>
+       <input aria-label="Session 1 topic" class="session-topic" placeholder="Study topic" type="text"/>
+      </div>
+     </div>
+     <div class="session-label">
+      <label for="session-time-2">
+       Session 2
+      </label>
+      <div class="session-fields">
+       <input class="session-time" id="session-time-2" type="time" value="13:00"/>
+       <input aria-label="Session 2 topic" class="session-topic" placeholder="Study topic" type="text"/>
+      </div>
+     </div>
+     <div class="session-label">
+      <label for="session-time-3">
+       Session 3
+      </label>
+      <div class="session-fields">
+       <input class="session-time" id="session-time-3" type="time" value="16:00"/>
+       <input aria-label="Session 3 topic" class="session-topic" placeholder="Study topic" type="text"/>
+      </div>
+     </div>
+     <button class="button secondary" id="save-sessions" type="button">
+      Save sessions
+     </button>
+     <p class="status-message" id="sessions-status" role="status">
+     </p>
+    </section>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <span>
+    FocusMate &middot; Focus better. Feel lighter. Achieve more.
+   </span>
+  </footer>
+ </body>
+</html>

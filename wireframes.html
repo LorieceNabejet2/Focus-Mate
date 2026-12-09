@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   FocusMate Wireframes
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <style>
+   .wf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.wf-card{padding:18px;background:#fff;border:1px solid #e5dcef;border-radius:14px}
+.wf-block{padding:10px;margin:7px 0;border:1px dashed #8060bb;border-radius:7px;background:#f7f2ff;font-size:12px;color:#302044}
+.wf-header{background:#302044;color:#fff;border:0}.wf-footer{background:#302044;color:#fff;border:0}
+.wf-row{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+@media(max-width:650px){.wf-grid{grid-template-columns:1fr}}
+  </style>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <img alt="FocusMate logo" src="focusmate-logo.png"/>
+   </a>
+   <nav aria-label="Main navigation" class="navigation">
+    <a class="nav-link" href="index.html">
+     Home
+    </a>
+    <a class="nav-link" href="about.html">
+     About
+    </a>
+    <a class="nav-link" href="timer.html">
+     Focus Timer
+    </a>
+    <a class="nav-link" href="tasks.html">
+     My Tasks
+    </a>
+    <a class="nav-link" href="planner.html">
+     Study Planner
+    </a>
+    <a class="nav-link" href="tips.html">
+     Study Tips
+    </a>
+    <a class="nav-link" href="resources.html">
+     Resources
+    </a>
+    <a class="nav-link" href="wellness.html">
+     Wellness
+    </a>
+    <a class="nav-link" href="references.html">
+     References
+    </a>
+   </nav>
+  </header>
+  <main class="page">
+   <section class="page-heading">
+    <p class="eyebrow">
+     DESIGN DOCUMENTATION
+    </p>
+    <h1>
+     FocusMate page wireframes
+    </h1>
+    <p class="lead">
+     These low-fidelity wireframes show the intended structure and hierarchy for every website page. They are layout plans, not screenshots of the finished design.
+    </p>
+   </section>
+   <div class="content-card">
+    <h2>
+     Shared page structure
+    </h2>
+    <div class="wf-block wf-header">
+     HEADER: logo at left &middot; consistent navigation across all pages
+    </div>
+    <div class="wf-block">
+     MAIN: page title + short purpose statement
+    </div>
+    <div class="wf-block">
+     CONTENT: cards, text, tools, or interactive controls specific to the page
+    </div>
+    <div class="wf-block wf-footer">
+     FOOTER: FocusMate tagline &middot; references link
+    </div>
+    <p class="reference-note">
+     On small screens, the navigation wraps and multi-column content stacks vertically.
+    </p>
+   </div>
+   <div class="wf-grid" style="margin-top:18px">
+    <div class="wf-card">
+     <h2>
+      1. Home
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Hero: headline + intro + primary actions + illustration
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Value 1
+      </div>
+      <div class="wf-block">
+       Value 2
+      </div>
+     </div>
+     <div class="wf-block">
+      Six study-tool cards
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="index.html">
+       Open Home page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      2. About
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + purpose
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Problem + objectives
+      </div>
+      <div class="wf-block">
+       Illustration / summary
+      </div>
+     </div>
+     <div class="wf-block">
+      Audience + accessibility + color rationale
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="about.html">
+       Open About page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      3. Focus Timer
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + instruction
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Timer + Start / Pause / Reset
+      </div>
+      <div class="wf-block">
+       Break reminder + task link
+      </div>
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="timer.html">
+       Open Timer page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      4. My Tasks
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + instruction
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Task input + task list + progress
+      </div>
+      <div class="wf-block">
+       Encouragement + planner link
+      </div>
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="tasks.html">
+       Open Tasks page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      5. Study Planner
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + instruction
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Daily goal form
+      </div>
+      <div class="wf-block">
+       Three timed sessions
+      </div>
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="planner.html">
+       Open Planner page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      6. Study Tips
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + short intro
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Tip card 1
+      </div>
+      <div class="wf-block">
+       Tip card 2
+      </div>
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Tip card 3
+      </div>
+      <div class="wf-block">
+       Tip card 4
+      </div>
+     </div>
+     <div class="wf-block">
+      Additional tips + source note
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="tips.html">
+       Open Tips page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      7. Resources
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + external-link note
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Resource card
+      </div>
+      <div class="wf-block">
+       Resource card
+      </div>
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Resource card
+      </div>
+      <div class="wf-block">
+       Resource card
+      </div>
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="resources.html">
+       Open Resources page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      8. Wellness
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + evidence note
+     </div>
+     <div class="wf-row">
+      <div class="wf-block">
+       Wellness advice cards
+      </div>
+      <div class="wf-block">
+       Supportive reminder
+      </div>
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+     <p>
+      <a href="wellness.html">
+       Open Wellness page
+      </a>
+     </p>
+    </div>
+    <div class="wf-card">
+     <h2>
+      9. References
+     </h2>
+     <div class="wf-block wf-header">
+      Logo + navigation
+     </div>
+     <div class="wf-block">
+      Page title + citation note
+     </div>
+     <div class="wf-block">
+      Five APA references with source links
+     </div>
+     <div class="wf-block wf-footer">
+      Footer
+     </div>
+    </div>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <span>
+    FocusMate &middot; Focus better. Feel lighter. Achieve more.
+   </span>
+   <a href="index.html">
+    Back to Home
+   </a>
+  </footer>
+ </body>
+</html>
