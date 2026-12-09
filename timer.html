@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FocusMate helps students organize schoolwork, manage study time, and build healthy study habits.">
+  <title>Focus Timer | FocusMate</title>
+  <link rel="icon" href="focusmate-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="FocusMate home">
+    <img src="focusmate-logo.png" alt="FocusMate logo: an open book and focus target">
+  </a>
+  <nav class="navigation" aria-label="Main navigation">
+    <a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="about.html">About</a>
+<a class="nav-link current" href="timer.html" aria-current="page">Focus Timer</a>
+<a class="nav-link" href="tasks.html">My Tasks</a>
+<a class="nav-link" href="planner.html">Study Planner</a>
+<a class="nav-link" href="tips.html">Study Tips</a>
+<a class="nav-link" href="resources.html">Resources</a>
+<a class="nav-link" href="wellness.html">Wellness</a>
+<a class="nav-link" href="references.html">References</a>
+  </nav>
+</header>
+<main id="main" class="page">
+
+<section class="page-heading"><p class="eyebrow">FOCUS SESSION</p><h1>Let's get in the zone.</h1><p class="lead">Work on one task, then take a short break. You can pause or reset at any time.</p></section>
+<div class="two-column timer-layout">
+  <section class="timer-card">
+    <p class="timer-label" id="timer-mode">Focus time</p>
+    <div class="timer-circle" aria-live="off"><strong id="timer-display">25:00</strong></div>
+    <div class="button-row"><button class="button primary" id="timer-start" type="button">Start</button><button class="button secondary" id="timer-reset" type="button">Reset</button></div>
+    <p class="status-message" id="timer-status" role="status">25 minutes focus · 5 minutes break</p>
+  </section>
+  <aside class="side-card"><div class="round-illustration" aria-hidden="true">⏳</div><h2>You can do it!</h2><p>Choose one task before you begin. When the focus session ends, stretch and rest your eyes.</p><a class="button secondary" href="tasks.html">Go to my tasks</a></aside>
+</div>
+
+</main>
+<footer class="site-footer">
+  <span>FocusMate · Focus better. Feel lighter. Achieve more.</span>
+  <a href="references.html">Sources & references</a>
+</footer>
+</body>
+</html>
