@@ -1,0 +1,37 @@
+FOCUSMATE - ALIGNED WEBSITE PROJECT
+
+OPEN THE WEBSITE
+1. Extract this ZIP archive.
+2. Keep all files in the same folder.
+3. Open index.html in a web browser.
+
+PAGES
+index.html (Home)
+about.html (About)
+timer.html (Focus Timer)
+tasks.html (My Tasks)
+planner.html (Study Planner)
+tips.html (Study Tips)
+resources.html (Resources)
+wellness.html (Wellness)
+
+PROJECT DOCUMENTATION
+- PROJECT_DOCUMENTATION.html: theme, problem, objectives, target audience,
+  color rationale, page list, and testing checklist.
+- wireframes.html: low-fidelity wireframes for all nine website pages.
+- Replace [Write your full name], [Write your section], and [Write your submission date]
+  in the project documentation before submitting.
+
+LOGO
+focusmate-logo.png is used in the top-left header across the pages.
+
+FUNCTIONS
+- Focus timer with 25-minute focus and 5-minute break cycles.
+- Task list with add, complete, remove, and progress tracking.
+- Study goal and three study sessions saved in the current browser.
+
+IMPORTANT
+Data is stored locally in the browser and does not sync across devices.
+Check all links and test on desktop and mobile before submitting.
+The contrast ratios in the documentation apply only to the listed foreground/background
+combinations; they do not constitute a full WCAG audit.
