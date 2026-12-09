@@ -7,7 +7,9 @@
   <title>My Tasks | FocusMate</title>
   <link rel="icon" href="focusmate-logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <script src="script.js" defer>
+    
+  </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -29,15 +31,37 @@
 </header>
 <main id="main" class="page">
 
-<section class="page-heading"><p class="eyebrow">YOUR MINI PLAN</p><h1>Today's priorities</h1><p class="lead">Write down your tasks and check them off as you finish. Your list is saved in this browser.</p></section>
+<section class="page-heading">
+  <p class="eyebrow">YOUR MINI PLAN</p>
+  <h1>Today's priorities</h1>
+  <p class="lead">Write down your tasks and check them off as you finish. Your list is saved in this browser.</p>
+  <section>
 <div class="two-column">
   <section class="content-card">
     <h2>Task list</h2>
-    <form id="task-form"><label class="sr-only" for="task-input">New task</label><input id="task-input" placeholder="e.g. Review biology notes" type="text" required><button class="button primary" type="submit">Add task</button></form>
-    <ul id="task-list" class="task-list" aria-label="Your tasks"></ul>
-    <div class="progress-area"><div class="progress-track" role="progressbar" aria-label="Tasks completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar"><span id="progress-fill"></span></div><p id="progress-text" role="status">0 of 0 tasks complete</p></div>
+    <form id="task-form">
+      <label class="sr-only" for="task-input">New task</label>
+      <input id="task-input" placeholder="e.g. Review biology notes" type="text" required>
+      <button class="button primary" type="submit">Add task</button>
+    </form>
+    <ul id="task-list" class="task-list" aria-label="Your tasks">
+      
+    </ul>
+    <div class="progress-area">
+      <div class="progress-track" role="progressbar" aria-label="Tasks completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+        <span id="progress-fill">
+          
+        </span>
+      </div>
+      <p id="progress-text" role="status">0 of 0 tasks complete</p>
+    </div>
   </section>
-  <aside class="side-card"><div class="round-illustration" aria-hidden="true">☑</div><h2>One thing at a time.</h2><p>You don't have to finish everything at once. Start with what matters most.</p><a class="button secondary" href="planner.html">Open my planner</a></aside>
+  <aside class="side-card">
+    <div class="round-illustration" aria-hidden="true">☑</div>
+    <h2>One thing at a time.</h2>
+      <p>You don't have to finish everything at once. Start with what matters most.</p>
+    <a class="button secondary" href="planner.html">Open my planner</a>
+  </aside>
 </div>
 
 </main>
