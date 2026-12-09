@@ -1,4 +1,4 @@
-FOCUSMATE - RUBRIC-ALIGNED WEBSITE PROJECT
+FOCUSMATE - ALIGNED WEBSITE PROJECT
 
 OPEN THE WEBSITE
 1. Extract this ZIP archive.
@@ -14,7 +14,6 @@ planner.html (Study Planner)
 tips.html (Study Tips)
 resources.html (Resources)
 wellness.html (Wellness)
-references.html (References)
 
 PROJECT DOCUMENTATION
 - PROJECT_DOCUMENTATION.html: theme, problem, objectives, target audience,
